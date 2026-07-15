@@ -1,12 +1,14 @@
 ".Holidays" <-
     structure(.Data = c(8035, 8180, 8220, 8285, 8365, 8394),
-              format = structure(.Data = "m/d/y", .Names = "dates"),
-              origin = structure(.Data = c(1, 1, 1970),
-              .Names = c("month", "day", "year")),
+              format =
+                  structure(.Data = "m/d/y", names = "dates"),
+              origin =
+                  structure(.Data = c(1, 1, 1970),
+                            names = c("month", "day", "year")),
               class = c("dates", "times"),
-              .Names = c("New Year's Day", "Memorial Day",
-              "Independence Day", "Labor Day", "Thanksgiving",
-              "Christmas"))
+              names = c("New Year's Day", "Memorial Day",
+                        "Independence Day", "Labor Day", "Thanksgiving",
+                        "Christmas"))
 "day.abb" <-
     c("Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat")
 "day.name" <-

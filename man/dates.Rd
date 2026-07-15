@@ -46,21 +46,29 @@
 \usage{
 dates(x, \dots)
 times(x, \dots)
+
+as.dates(x, \dots)
+as.times(x, \dots)
 }
 \arguments{
-  \item{x}{a chron object, a character vector, or a numeric vector
+  \item{x}{For \code{dates} and \code{times}: 
+    a chron object, a character vector, or a numeric vector
     specifying time. If character, it must be in a format recognized by
     \code{chron()}.  If numeric, it specifies Julian dates, i.e., number
-    of days since an origin.}
-  \item{...}{parameters for \code{chron()}.}
+    of days since an origin.
+    For \code{as.dates} and \code{as.times}: an \R object.
+  }
+  \item{...}{For \code{dates} and \code{times}:
+    further arguments to be passed to \code{chron()}.
+    For \code{as.dates} and \code{as.times}: further arguments passed to
+    or from other methods.}
 }
 \value{
   An object of class \code{dates} or \code{times}, depending of the
-  function called.
-
-  These functions return objects inheriting from dates and times,
-  respectively.  They call \code{chron()} if \code{x} does not belong to
-  any of the chronological classes.
+  function called.  Functions \code{dates} and \code{times} return
+  objects inheriting from dates and times, respectively.  They call
+  \code{chron()} if \code{x} does not belong to any of the chronological
+  classes. 
 }
 \examples{
 dts <- dates(c("02/27/92", "02/27/92", "01/14/92",

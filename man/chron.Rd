@@ -17,6 +17,9 @@
 \usage{
 chron(dates., times., format = c(dates = "m/d/y", times = "h:m:s"),
       out.format, origin.)
+
+as.chron(x, ...)
+is.chron(x)
 }
 \arguments{
   \item{dates.}{character or numeric vector specifying dates.  If
@@ -52,6 +55,8 @@ chron(dates., times., format = c(dates = "m/d/y", times = "h:m:s"),
     you may set the option \code{chron.origin} to specify your own
     default, e.g.,
     \code{options(chron.origin = c(month=1, day=1, year=1990))}.}
+  \item{x}{an \R object.}
+  \item{...}{further arguments passed to or from other methods.}
 }
 \value{
   An object of class \code{"times"} if only \code{times.} were

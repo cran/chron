@@ -1,6 +1,16 @@
+2026-07-14  Kurt Hornik  <Kurt.Hornik@wu.ac.at>
+
+	* DESCRIPTION: New version is 2.3-63.
+
+	* R/utils.R: Avoid now-deprecated structure() special names.
+
+	* man/chron.Rd:
+	* man/dates.Rd:
+	Add missing usages.
+
 2024-12-30  Kurt Hornik  <Kurt.Hornik@wu.ac.at>
 
-	* DESCRIPTION: New versino is 2.3-62.
+	* DESCRIPTION: New version is 2.3-62.
 
 	* R/scale.R:
 	Tweak.
